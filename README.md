@@ -1,32 +1,52 @@
-# React + TypeScript + Vite
+# Tip Calculator | 餐廳小費計數機
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A mobile-first, responsive restaurant tip calculator and bill splitter built with React, TypeScript, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Tip Comparison**: Side-by-side comparison for `10%`, `15%`, `18%`, `20%`, and `25%`, plus a custom tip slider and numeric input (`0%–100%`) with instant tip and total calculation.
+- **Rounding Options**: Calculate exact amounts, round to the nearest `$1`, or round up to the next `$1`.
+- **Bill Splitting**: Dropdown selector for `1–20` people with per-person total and bill/tip breakdown.
+- **System Theme Support**: Follows device Light/Dark mode (`prefers-color-scheme`) by default, with a manual `Auto / Light / Dark` toggle.
+- **Bilingual (繁體中文 / English)**: Automatically detects device language (`zh` → Traditional Chinese, otherwise English) with a one-click language switcher.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React 19 + TypeScript + Vite
+- **Styling**: Tailwind CSS v4 + Lucide Icons
+- **Testing & Linting**: Vitest + Oxlint
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start local development server |
+| `npm test` | Run unit tests with Vitest |
+| `npm run lint` | Run Oxlint checks |
+| `npm run build` | Type-check and build for production |
+| `npm run preview` | Preview the production build locally |
+
+## Project Structure
+
+```text
+src/
+├── App.tsx                 # Main UI and responsive layout
+├── i18n/
+│   └── translations.ts     # Traditional Chinese & English strings + language detection
+├── utils/
+│   ├── calculator.ts       # Tip, rounding, and bill-splitting logic
+│   └── calculator.test.ts  # Unit tests for calculator logic
+├── index.css               # Tailwind CSS v4 entry & dark mode variant
+└── main.tsx                # App entry point
+```
+
+## License
+
+© 2026 PlanckBit. All rights reserved.
