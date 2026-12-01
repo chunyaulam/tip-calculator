@@ -7,6 +7,7 @@ import {
   SunMoon,
   Users,
 } from 'lucide-react';
+import { AdBanner } from './components/AdBanner';
 import { detectPreferredLanguage, translations, type Language } from './i18n/translations';
 import {
   calculateBill,
@@ -374,6 +375,8 @@ export function App() {
               </div>
             </div>
           </section>
+
+          <AdBanner label={t.adLabel} />
         </main>
 
         <footer className="mt-6 border-t border-stone-200/80 pt-4 text-center text-xs text-stone-400 dark:border-stone-800/80 dark:text-stone-500">
