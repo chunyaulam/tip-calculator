@@ -42,7 +42,6 @@ export const translations = {
     totalCol: '總數',
     perPersonTotalRow: '每人應付',
     perPersonBreakdown: '帳單 {bill} ＋ 小費 {tip}',
-    adLabel: '廣告',
     footerCopyright: '© {year} PlanckBit · 版權所有',
   },
   en: {
@@ -66,7 +65,6 @@ export const translations = {
     totalCol: 'Total',
     perPersonTotalRow: 'Per Person',
     perPersonBreakdown: '{bill} bill + {tip} tip',
-    adLabel: 'Ad',
     footerCopyright: '© {year} PlanckBit. All rights reserved.',
   },
 } as const;
